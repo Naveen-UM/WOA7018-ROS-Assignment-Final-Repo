@@ -1,0 +1,69 @@
+Language model created by QuickLM on Thu Jan 15 04:42:38 EST 2026
+Copyright (c) 1996-2010 Carnegie Mellon University and Alexander I. Rudnicky
+
+The model is in standard ARPA format, designed by Doug Paul while he was at MITRE.
+
+The code that was used to produce this language model is available in Open Source.
+Please visit http://www.speech.cs.cmu.edu/tools/ for more information
+
+The (fixed) discount mass is 0.5. The backoffs are computed using the ratio method.
+This model based on a corpus of 11 sentences and 13 words
+
+\data\
+ngram 1=13
+ngram 2=22
+ngram 3=11
+
+\1-grams:
+-0.7782 </s> -0.3010
+-0.7782 <s> -0.2218
+-1.8195 BOTTLE -0.2218
+-1.8195 CUP -0.2218
+-1.8195 JUG -0.2218
+-1.8195 MOBILE -0.2218
+-1.8195 MOUSE -0.2218
+-1.8195 PEN -0.2218
+-1.8195 PHONE -0.2218
+-1.8195 REST -0.2218
+-1.8195 SEARCH -0.2218
+-1.8195 START -0.2218
+-1.8195 STOP -0.2218
+
+\2-grams:
+-1.3424 <s> BOTTLE 0.0000
+-1.3424 <s> CUP 0.0000
+-1.3424 <s> JUG 0.0000
+-1.3424 <s> MOBILE 0.0000
+-1.3424 <s> MOUSE 0.0000
+-1.3424 <s> PEN 0.0000
+-1.3424 <s> PHONE 0.0000
+-1.3424 <s> REST 0.0000
+-1.3424 <s> SEARCH 0.0000
+-1.3424 <s> START 0.0000
+-1.3424 <s> STOP 0.0000
+-0.3010 BOTTLE </s> -0.3010
+-0.3010 CUP </s> -0.3010
+-0.3010 JUG </s> -0.3010
+-0.3010 MOBILE </s> -0.3010
+-0.3010 MOUSE </s> -0.3010
+-0.3010 PEN </s> -0.3010
+-0.3010 PHONE </s> -0.3010
+-0.3010 REST </s> -0.3010
+-0.3010 SEARCH </s> -0.3010
+-0.3010 START </s> -0.3010
+-0.3010 STOP </s> -0.3010
+
+\3-grams:
+-0.3010 <s> BOTTLE </s>
+-0.3010 <s> CUP </s>
+-0.3010 <s> JUG </s>
+-0.3010 <s> MOBILE </s>
+-0.3010 <s> MOUSE </s>
+-0.3010 <s> PEN </s>
+-0.3010 <s> PHONE </s>
+-0.3010 <s> REST </s>
+-0.3010 <s> SEARCH </s>
+-0.3010 <s> START </s>
+-0.3010 <s> STOP </s>
+
+\end\
